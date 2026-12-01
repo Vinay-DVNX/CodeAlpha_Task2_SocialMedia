@@ -1,0 +1,304 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f2f7f4;
+    color: #1b3029;
+    font: 16px/1.5 Segoe UI, Arial, sans-serif;
+}
+
+.topbar {
+    height: 68px;
+    background: white;
+    border-bottom: 1px solid #dfebe4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 max(5%, calc((100% - 1100px)/2));
+    position: sticky;
+    top: 0;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: 800;
+    color: #16765d;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav a,
+.link-btn {
+    color: #16765d;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.link-btn {
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+.layout {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 22px;
+}
+
+.card,
+.post {
+    background: #fff;
+    border: 1px solid #dfebe4;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 5px 18px #163b2a08;
+}
+
+.side {
+    text-align: center;
+    height: max-content;
+    position: sticky;
+    top: 90px;
+}
+
+.avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #dff2e9;
+    color: #16765d;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.avatar.big {
+    width: 72px;
+    height: 72px;
+    margin: auto;
+    font-size: 22px;
+}
+
+.muted,
+small {
+    color: #71827a;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 18px;
+}
+
+.stats div {
+    display: grid;
+}
+
+.stats b {
+    font-size: 20px;
+}
+
+.stats small {
+    font-size: 12px;
+}
+
+.outline {
+    display: block;
+    border: 1px solid #16765d;
+    border-radius: 9px;
+    padding: 8px;
+    text-decoration: none;
+    color: #16765d;
+}
+
+.auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.auth-grid form {
+    background: #f8fbf9;
+    border: 1px solid #e1ebe5;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+input,
+textarea {
+    width: 100%;
+    display: block;
+    margin-top: 6px;
+    padding: 11px;
+    border: 1px solid #cfddd5;
+    border-radius: 9px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.primary {
+    background: #16765d;
+    color: white;
+    border: 0;
+    border-radius: 9px;
+    padding: 10px 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.auth-grid .primary {
+    width: 100%;
+}
+
+.message {
+    color: #16765d;
+    font-size: 13px;
+    min-height: 18px;
+}
+
+.feed-title {
+    margin: 25px 0 12px;
+}
+
+.feed-list {
+    display: grid;
+    gap: 14px;
+}
+
+.post-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-content {
+    white-space: pre-wrap;
+    margin: 16px 0;
+    overflow-wrap: anywhere;
+}
+
+.post-actions {
+    border-top: 1px solid #e6eee9;
+    padding-top: 10px;
+}
+
+.action-btn {
+    background: #fff;
+    border: 1px solid #dce8e1;
+    border-radius: 8px;
+    padding: 7px 12px;
+    cursor: pointer;
+    color: #16765d;
+}
+
+.action-btn.liked {
+    background: #e6f5ed;
+}
+
+.comments {
+    border-left: 2px solid #e0eee6;
+    padding-left: 10px;
+    margin-top: 12px;
+}
+
+.comment {
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+.comment-form {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.comment-form input {
+    margin: 0;
+}
+
+.profile-wrap {
+    max-width: 760px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+.profile-card {
+    text-align: center;
+}
+
+.profile-card form {
+    max-width: 500px;
+    text-align: left;
+    margin: 20px auto;
+}
+
+.profile-posts {
+    margin-top: 26px;
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #173b30;
+    color: #fff;
+    padding: 12px;
+    border-radius: 9px;
+    opacity: 0;
+}
+
+.toast.show {
+    opacity: 1;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 720px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .side {
+        position: static;
+    }
+
+    .auth-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        padding: 0 16px;
+    }
+}

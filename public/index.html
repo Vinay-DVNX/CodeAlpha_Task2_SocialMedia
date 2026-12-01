@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SocialHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="/">● SocialHub</a>
+        <nav><a href="/">Home</a><a id="profileLink" href="profile.html" hidden>My Profile</a><button id="logoutBtn"
+                class="link-btn" hidden>Log out</button></nav>
+    </header>
+    <main class="layout">
+        <aside class="card side">
+            <div class="avatar big">SH</div>
+            <h2 id="sideName">Welcome!</h2>
+            <p id="sideBio" class="muted">A place to connect and share.</p>
+            <div class="stats">
+                <div><b id="followerCount">0</b><small>Followers</small></div>
+                <div><b id="followingCount">0</b><small>Following</small></div>
+            </div><a id="sideProfile" class="outline" href="profile.html" hidden>View profile</a>
+        </aside>
+        <section class="feed">
+            <section id="authPanel" class="card">
+                <h1>Join the conversation</h1>
+                <p class="muted">Create an account or log in to share posts.</p>
+                <div class="auth-grid">
+                    <form id="loginForm">
+                        <h2>Log in</h2><label>Email<input type="email" name="email"
+                                required></label><label>Password<input type="password" name="password"
+                                required></label><button class="primary">Log in</button>
+                    </form>
+                    <form id="registerForm">
+                        <h2>Create account</h2><label>Username<input name="username" minlength="3" maxlength="24"
+                                required></label><label>Email<input type="email" name="email"
+                                required></label><label>Password<input type="password" name="password" minlength="6"
+                                required></label><button class="primary">Sign up</button>
+                    </form>
+                </div>
+                <p id="authMessage" class="message"></p>
+            </section>
+            <section id="composer" class="card" hidden>
+                <h2>Create a post</h2>
+                <form id="postForm"><textarea name="content" maxlength="1000" required
+                        placeholder="What's on your mind?"></textarea><button class="primary">Publish post</button>
+                </form>
+                <p id="postMessage" class="message"></p>
+            </section>
+            <h2 class="feed-title">Latest posts</h2>
+            <div id="feedList" class="feed-list">Loading posts...</div>
+        </section>
+    </main>
+    <div id="toast" class="toast"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>

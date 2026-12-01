@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>My Profile | SocialHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="/">● SocialHub</a>
+        <nav><a href="/">Home</a><button id="logoutBtn" class="link-btn">Log out</button></nav>
+    </header>
+    <main class="profile-wrap">
+        <section class="card profile-card">
+            <div class="avatar big">SH</div>
+            <h1 id="profileName">My profile</h1>
+            <p id="profileEmail" class="muted"></p>
+            <form id="profileForm"><label>About me<textarea name="bio" maxlength="160"
+                        placeholder="Write a short bio"></textarea></label><button class="primary">Save profile</button>
+            </form>
+            <p id="profileMessage" class="message"></p>
+            <div class="stats">
+                <div><b id="profileFollowers">0</b><small>Followers</small></div>
+                <div><b id="profileFollowing">0</b><small>Following</small></div>
+            </div>
+        </section>
+        <section class="profile-posts">
+            <h2>My posts</h2>
+            <div id="myPosts" class="feed-list"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
